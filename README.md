@@ -1,5 +1,7 @@
 # ADBQ USB temperature sensor
 
+*2025-10-08 - 2025-11-26*
+
 ESP32-S3 based temperature USB-C compact sensor board made to test small step-down power supply design, i2c ambient temperature sensors, led segment displays and custom class USB peripherals.
 
 ## IC List
